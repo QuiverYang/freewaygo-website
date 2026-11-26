@@ -1,0 +1,11 @@
+name: 官網內容建議
+description: 建議補充的說明或官網內容。
+title: '[建議] '
+body:
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 希望補充或改善什麼？
+      description: 請勿包含私人帳號、個人位置或其他敏感資料。
+    validations:
+      required: true

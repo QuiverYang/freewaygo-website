@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quiveryang.github.io/freewaygo-website/sitemap.xml

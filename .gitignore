@@ -1,0 +1,26 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+.screenshots/
+.artifacts/
+# This repository is only for the public website.
+lib/
+android/
+ios/
+build/
+*.dart
+*.apk
+*.aab
+*.ipa
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+*service-account*.json

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: App 使用問題與聯絡開發者
+    url: https://quiveryang.github.io/freewaygo-website/support/
+    about: App 操作、圖資與裝置問題請使用支援中心的 Email。
+  - name: 帳號與資料刪除
+    url: https://quiveryang.github.io/freewaygo-website/delete-account/
+    about: 請使用私人 Email 管道，不要在公開 Issue 貼上帳號或本機代號。
